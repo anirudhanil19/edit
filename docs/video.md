@@ -16,6 +16,7 @@
 * 🌟 **[Vivarium](https://vivarium.st/)**, [2](https://vivarium.cx/) or [Sinya](https://sinya.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Discord](https://discord.gg/pxVxUdFxj5)
 * 🌟 **[ArrowTV](https://arrowtv.net/)**, [2](https://arrowtv.st/) or [Cinezo](https://www.cinezo.st/), [2](https://www.flikhub.net/) - 4K / Dual Audio / External Subs / Ad-Toggle
 * 🌟 **[Cinejoy](https://cinejoy.pk/)** - 4K / Dual Audio / External Subs / Ad-Toggle
+* 🌟 **[AbsolutePadam](https://absolute-padam.vercel.app/)** - 4K / Dual Audio / External Subs
 * 🌟 **[Movy](https://www.movy.sx/)** or [Racz](http://www.racz.to) - 4K / Dual Audio / External Subs / Ad-Toggle
 * 🌟 **[Vumeto](https://vumeto.live/)** - 4K / Dual Audio / External Subs / Ad-Toggle
 * 🌟 **[7Movies](https://7movies.mn/)**, [2](https://7shows.st/) - 4K / Dual Audio / External Subs / Ad-Toggle / [Mirrors](https://7movies.fyi/) / [Discord](https://discord.gg/JxgRaYMVHF) / [Telegram](https://t.me/+0XhCnzzvCt9hMTNl)
